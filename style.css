@@ -1,0 +1,12 @@
+body { font-family: system-ui, sans-serif; background: #111; color: #eee; margin: 2rem; }
+h1 { color: #6cf; }
+#status, #progress { margin: 1rem 0; }
+#progress { height: 8px; background: #333; }
+.controls, #chairs { display: flex; gap: 1rem; flex-wrap: wrap; margin: 1rem 0; }
+button { background: #6cf; color: #000; border: none; padding: 0.5rem 1rem; cursor: pointer; }
+input, select { background: #222; color: #eee; border: 1px solid #444; padding: 0.3rem; }
+#playhead-container { height: 4px; background: #333; margin: 1rem 0; }
+#playhead { height: 100%; background: #6cf; width: 0%; }
+#punch { background: #222; padding: 1rem; white-space: pre-wrap; }
+.missing { color: #f66; }
+#unlock-area { margin: 1rem 0; }
