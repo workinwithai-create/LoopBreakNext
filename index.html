@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>LoopBreakNext — Loop to Full Form Desk</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>LoopBreakNext</h1>
+  <p>True next-level 8-bar loop form expander. Tap anywhere to start audio. Live section-aware arrangement.</p>
+  <div id="status">Loading…</div>
+  <div id="progress"></div>
+  <div id="unlock-area">
+    <input id="unlock-key" placeholder="Unlock key for full exports ($19)" />
+    <button id="unlock">Unlock</button>
+    <span id="unlocked-status">Demo mode (≤16 bars)</span>
+  </div>
+  <div class="controls">
+    <label>BPM <input id="bpm" type="number" min="60" max="180" value="100"></label>
+    <label>Key <select id="key">
+      <option>Am</option><option>C</option><option>G</option><option>F</option><option>Dm</option>
+      <option>Em</option><option>Bm</option><option>D</option><option>E</option><option>A</option>
+    </select></label>
+    <label>Chords <input id="chords" value="Am F C G"></label>
+    <label>Bars <input id="bars" type="number" min="8" max="64" value="16"></label>
+    <button id="play">Play</button>
+    <button id="stop">Stop</button>
+    <button id="export-wav">Export WAV (loop)</button>
+    <button id="export-wav-tail">Export WAV (with tail)</button>
+    <button id="export-mid">Export MIDI</button>
+  </div>
+  <div id="chairs">
+    <label><input type="checkbox" data-chair="drums" checked> Drums</label>
+    <label><input type="checkbox" data-chair="bass" checked> Bass</label>
+    <label><input type="checkbox" data-chair="piano" checked> Piano</label>
+    <label><input type="checkbox" data-chair="guitar" checked> Guitar</label>
+    <label><input type="checkbox" data-chair="violin"> Violin</label>
+    <label><input type="checkbox" data-chair="trumpet"> Trumpet</label>
+  </div>
+  <div id="playhead-container"><div id="playhead"></div></div>
+  <pre id="punch"></pre>
+  <script src="app.js"></script>
+</body>
+</html>
