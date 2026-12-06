@@ -1,0 +1,14 @@
+body { font-family: system-ui, sans-serif; background: #0a0a12; color: #eee; margin: 2rem; line-height: 1.4; }
+h1 { color: #6cf; margin-bottom: 0.5rem; }
+#status, #progress { margin: 1rem 0; font-weight: 500; }
+#progress { min-height: 1.2em; }
+.controls, #chairs { display: flex; gap: 1rem; flex-wrap: wrap; margin: 1rem 0; align-items: center; }
+button { background: #6cf; color: #000; border: none; padding: 0.5rem 1rem; cursor: pointer; border-radius: 4px; font-weight: 600; }
+button:hover { background: #8ef; }
+input, select { background: #1a1a22; color: #eee; border: 1px solid #444; padding: 0.4rem; border-radius: 3px; }
+#playhead-container { height: 6px; background: #222; margin: 1rem 0; border-radius: 3px; overflow: hidden; }
+#playhead { height: 100%; background: linear-gradient(90deg, #6cf, #f6c); width: 0%; transition: width 0.05s linear; }
+#punch { background: #16161e; padding: 1rem; white-space: pre-wrap; border-radius: 6px; border: 1px solid #333; }
+.missing { color: #f66; font-weight: bold; }
+#unlock-area { margin: 1rem 0; display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap; }
+#unlocked-status { color: #8f8; }
