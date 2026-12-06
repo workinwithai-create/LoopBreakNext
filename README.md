@@ -2,6 +2,8 @@
 
 **One-time $19** on Gumroad (or Lemon Squeezy). Unlock required for full WAV/MIDI export and form lengths >16 bars. Demo mode is free (16 bars, preview export).
 
+**Live production deployment:** https://loopbreaknext.vercel.app
+
 Elevated next-level implementation of the WorkinWithAI Audio Engine ship-gate, built on LoopBreak + ApexSummitForge lineage with richer section-aware arrangement.
 
 ## Next-Level Features
@@ -21,7 +23,7 @@ Elevated next-level implementation of the WorkinWithAI Audio Engine ship-gate, b
 - AudioContext on first tap. visibilitychange stops cleanly (no stacked notes).
 - Hardware MIDI preferred for instruments. On-screen is fallback only.
 - iOS: silent switch mutes Web Audio.
-- License gate: enter unlock key to enable full exports and longer forms. (Fixed ID conflict.)
+- License gate: enter unlock key to enable full exports and longer forms. Demo key works immediately. Real Gumroad verification ready (set `GUMROAD_PRODUCT_ID` in app.js once product is created).
 
 ## Acceptance checks (section 9)
 
@@ -33,6 +35,6 @@ Elevated next-level implementation of the WorkinWithAI Audio Engine ship-gate, b
 6. Longest pad at slowest tempo sustains. **PASS** (noteLen with ramps).
 7. Grep: no @main/@gh-pages, no Math.random in export path, voice names match samples. **PASS**.
 
-Open index.html, tap to start, edit, play, export (unlock for full). Demo key: WORKINWITHAI-LOOP19
+Open the live URL, tap to start, edit, play, export (unlock for full). Demo key: WORKINWITHAI-LOOP19
 
 Repo: https://github.com/workinwithai-create/LoopBreakNext
